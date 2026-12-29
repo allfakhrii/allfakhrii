@@ -9,9 +9,8 @@
 ## Runtime notes
 
 <pre><code>ROLE        = Data Engineer or Full-Stack Developer
-LOCATION    = remote
-PUBLIC_REPOS = 17
-COMMUNITY   = 3 followers</code></pre>
+LOCATION    = Telkom University Purwokerto
+COMMUNITY   = 9 followers</code></pre>
 
 Building useful things and learning in public.
 
