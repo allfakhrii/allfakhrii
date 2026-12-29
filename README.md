@@ -14,7 +14,4 @@
   <img src="https://www.gitskins.com/api/section/social?username=allfakhrii&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F215516864%3Fu%3Df1c5f396f7d9638d535f3cd23e561040a45cee67%26v%3D4" alt="allfakhrii social visual" />
 </p>
 
-<a href="https://github.com/allfakhrii">GitHub</a>
-<a href="https://github.com/allfakhrii">GitHub</a>
-
 <p align="center"><sub>Al-Fakhri · Backend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
